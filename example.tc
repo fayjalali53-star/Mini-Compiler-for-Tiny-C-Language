@@ -1,0 +1,11 @@
+// Sample Tiny C program
+int a = 10;
+int b = 3;
+int result = a + b * 2;
+
+printf(result);
+
+while (a > 7) {
+    printf(a);
+    a = a - 1;
+}
